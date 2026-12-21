@@ -1,23 +1,32 @@
-### Hi there, I'm Felipe Camargo!👋
+## Hi, I'm Luís Felipe Camargo
 
-I love to explore new languages and learn new skills... here I show some of my portfolio. I hope you enjoy it!
+**Senior Mobile Engineer — Flutter & Kotlin (Android)**
 
-- 🔭 I’m currently working in mobile & WEB projects (Flutter, Kotlin and Angular)
-- 🌱 I’m currently learning C#/.NET.
-- 💬 Ask me about anything [here](https://api.whatsapp.com/send?phone=12982805314&text=Sou%20o%20Lu%C3%ADs%20Felipe!)
+I build banking and investment apps used by millions of customers — so far at Bradesco, XP Inc. and Santander, through the consultancy Avanade. My focus is authentication and security flows (biometrics, OTP, token-based login, credential encryption) and migrating legacy apps to modern, modular stacks.
 
-**Languages and Tools:**  
+- Currently: building the migration of customers from a legacy Java/XML banking app to a new modular app in Kotlin and Jetpack Compose
+- Technical reference for a 4-engineer squad: code review, pair programming and onboarding
+- I care about accessibility: TalkBack, Compose semantics and content descriptions
+- Part-time programming instructor (fundamentals: logic, HTML/CSS, JavaScript)
+- Open to Senior Mobile roles in Portugal (Braga, Porto or Lisbon) · native Portuguese speaker
 
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png"></code> Flutter
-<br>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kotlin/kotlin.png"></code> Kotlin - Android
-<br>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/angular/angular.png"></code> Angular
-<br>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/javascript/javascript.png"></code> NextJs and React Native
-<br>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/graphql/graphql.png"></code> GraphQL
+### Building in public
 
-<a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=camargolfelipe&layout=compact&theme=buefy&hide_border=true" /></a>
+**PIX Wallet** — a simulated digital wallet built twice, so the same domain can be compared across stacks:
 
+| | Android | Flutter |
+| --- | --- | --- |
+| Stack | Kotlin · Jetpack Compose · Hilt · Coroutines/Flow · Room · Paging 3 | Dart · Bloc · go_router · dio · drift |
+| Focus | Biometric login, token encrypted with Android Keystore, PIX transfer flow, offline mode, accessibility | Same features, golden tests, platform comparison |
+| Status | Starting January 2027 | Planned for March 2027 |
 
+### Tech stack
+
+**Mobile:** Kotlin · Jetpack Compose · Android Views (XML) · Coroutines · Flutter · Dart · Bloc
+**Architecture:** MVVM · modular architecture · dependency injection · REST · GraphQL
+**Quality & delivery:** unit testing · SonarQube · GitHub Actions · Firebase
+**Also:** Java (legacy Android) · Angular (WebView modules) · Next.js · React Native
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/lfelipe-camargo/) · dev.felipecamargo@gmail.com
