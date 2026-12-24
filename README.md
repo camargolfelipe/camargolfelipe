@@ -2,7 +2,7 @@
 
 **Senior Mobile Engineer — Flutter & Kotlin (Android)**
 
-I build banking and investment apps used by millions of customers — so far at Bradesco, XP Inc. and Santander, through the consultancy Avanade. My focus is authentication and security flows (biometrics, OTP, token-based login, credential encryption) and migrating legacy apps to modern, modular stacks.
+I build banking and investment apps — so far for Bradesco, XP Inc. and SuperDigital (Santander), through the consultancy Avanade — including apps with millions of users. My focus is authentication and security flows (biometrics, OTP, token-based login, credential encryption) and migrating legacy apps to modern, modular stacks.
 
 - Currently: building the migration of customers from a legacy Java/XML banking app to a new modular app in Kotlin and Jetpack Compose
 - Technical reference for a 4-engineer squad: code review, pair programming and onboarding
